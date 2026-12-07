@@ -302,5 +302,20 @@
     "category": "AI & Phần mềm",
     "theme": "violet",
     "order": 0
+  },
+  "cong-phap/index.html": {
+    "title": "Linh khí & Công pháp — Hồ sơ nghiên cứu",
+    "description": "Năng lượng sinh học, công pháp cổ truyền, thư viện Hán văn và lộ trình kiểm chứng khoa học.",
+    "category": "Giáo dục & Luyện tập",
+    "tags": [
+      "Linh khí",
+      "Công pháp",
+      "Cổ thư",
+      "Nội đan",
+      "Sinh học"
+    ],
+    "icon": "☯",
+    "theme": "amber",
+    "order": 0
   }
 }

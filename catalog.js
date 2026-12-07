@@ -123,6 +123,27 @@ window.HTML_LAB_CATALOG = {
       "order": 0
     },
     {
+      "path": "cong-phap/index.html",
+      "title": "Linh khí & Công pháp — Hồ sơ nghiên cứu",
+      "description": "Năng lượng sinh học, công pháp cổ truyền, thư viện Hán văn và lộ trình kiểm chứng khoa học.",
+      "category": "Giáo dục & Luyện tập",
+      "parent": "",
+      "groupTitle": "",
+      "groupDescription": "",
+      "linkTitle": "",
+      "tags": [
+        "Linh khí",
+        "Công pháp",
+        "Cổ thư",
+        "Nội đan",
+        "Sinh học"
+      ],
+      "icon": "☯",
+      "theme": "amber",
+      "featured": false,
+      "order": 0
+    },
+    {
       "path": "mausbot.html",
       "title": "MausBot — Hồ sơ kỹ thuật",
       "description": "Nghiên cứu MausBot: Agent Harness, CLI drivers, multi-agent, delegation, self-hosting và hướng áp dụng cho Alpha.",
@@ -737,7 +758,7 @@ window.HTML_LAB_CATALOG = {
     },
     {
       "path": "luopan.html",
-      "title": "La Kinh — La bàn phong thủy",
+      "title": "La Kinh — La bàn phong thủyThước thủy tròn — bọt khí hướng về phía cao",
       "description": "La Kinh tổng hợp với thước thủy bọt khí, Tam Bàn 24 Sơn, 72 Xuyên Sơn Long, 60 Thấu Địa Long, 64 quẻ và cảm biến điện thoại.",
       "category": "Khoa học & Điện tử",
       "parent": "",
