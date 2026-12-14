@@ -757,6 +757,28 @@ window.HTML_LAB_CATALOG = {
       "order": 999
     },
     {
+      "path": "hindsight.html",
+      "title": "Hindsight Memory — Architecture Lab",
+      "description": "Khám phá kiến trúc bộ nhớ AI, Retain / Recall / Reflect, PostgreSQL, self-host và phương án tích hợp Memory Hub.",
+      "category": "AI & Phần mềm",
+      "parent": "",
+      "groupTitle": "",
+      "groupDescription": "",
+      "linkTitle": "",
+      "tags": [
+        "AI Agent",
+        "Memory",
+        "Hindsight",
+        "MCP",
+        "PostgreSQL",
+        "Self-host"
+      ],
+      "icon": "🧠",
+      "theme": "cyan",
+      "featured": false,
+      "order": 999
+    },
+    {
       "path": "luopan.html",
       "title": "La Kinh — La bàn phong thủyThước thủy tròn — bọt khí hướng về phía cao",
       "description": "La Kinh tổng hợp với thước thủy bọt khí, Tam Bàn 24 Sơn, 72 Xuyên Sơn Long, 60 Thấu Địa Long, 64 quẻ và cảm biến điện thoại.",
